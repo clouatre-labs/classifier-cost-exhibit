@@ -3,24 +3,6 @@ name: CI
 on:
   pull_request:
     branches: [main]
-    paths:
-      - "REUSE.toml"
-      - ".reuse/**"
-      - ".github/**"
-      - ".commitlintrc.yml"
-      - ".zenodo.json"
-      - "CITATION.cff"
-      - "CONTRIBUTING.md"
-      - "docs/**"
-      - "experiments/**"
-      - "recipe/**"
-      - "results/**"
-      - "seal.json"
-      - "pipeline.py"
-      - "analysis.py"
-      - "validate_schema.py"
-      - "**.md"
-
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
